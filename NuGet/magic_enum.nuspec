@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>magic_enum</id>
+    <version>0.9.7.0</version>
+    <title>magic_enum</title>
+    <authors>Neargye; 埃博拉酱</authors>
+    <owners>埃博拉酱</owners>
+		<license type="expression">MIT</license>
+    <projectUrl>https://github.com/Ebola-Chan-bot/magic_enum-NuGet</projectUrl>
+		<icon>图标.jpg</icon>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>现代C++的枚举静态反射（指向字符串、从字符串、迭代）可支持任何枚举类型，无需宏或样板代码。</description>
+    <releaseNotes>https://github.com/Neargye/magic_enum/releases</releaseNotes>
+    <tags>native magic_enum</tags>
+		<readme>README.md</readme>
+  </metadata>
+</package>

@@ -1,4 +1,3 @@
-build*/
 cmake_build*/
 install_dir/
 .vscode/
@@ -54,3 +53,7 @@ _deps
 ### Bazel build artifacts ###
 /bazel-*
 /test/bazel-*
+
+NuGet/build/native/magic_enum
+NuGet/README.md
+**/*.nupkg
